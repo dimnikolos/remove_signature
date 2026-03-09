@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Αφαίρεση υπογραφών</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --secondary: #e2e8f0;
+            --secondary-hover: #cbd5e1;
+            --text-main: #1e293b;
+            --text-light: #64748b;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 1rem 3rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--text-main);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--secondary-hover);
+        }
+
+        .section {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-item h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-main);
+        }
+
+        .feature-item p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        svg {
+            width: 20px;
+            height: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Αφαίρεση υπογραφών</h1>
+            <p class="subtitle">Ένα απλό εργαλείο που διευκολύνει την πρωτοκόλληση έγγραφων, αφαιρώντας αυτόματα την
+                υπογραφή όπου χρειάζεται.</p>
+
+            <div class="buttons">
+                <a href="#download" class="btn btn-primary">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    Λήψη επέκτασης
+                </a>
+            </div>
+        </header>
+
+        <div class="section">
+            <h2 class="section-title">Πώς λειτουργεί</h2>
+            <div class="features">
+                <div class="feature-item">
+                    <h3><span>📄</span> Ένα ενιαίο έγγραφο</h3>
+                    <p>Ξεχάστε τα διπλά αρχεία (με/χωρίς υπογραφή). Κρατάτε μόνο το βασικό αρχείο Word.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><span>✍️</span> Απλά πρότυπα</h3>
+                    <p>Στα πρότυπά μας υπάρχει ένα προκαθορισμένο πλαίσιο. Εσείς απλά βάζετε την υπογραφή σας εκεί.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><span>🛡️</span> Τοπική λειτουργία</h3>
+                    <p>Η αφαίρεση της υπογραφής γίνεται στον υπολογιστή σας κατά το ανέβασμα, με ασφάλεια και ταχύτητα.
+                        Δεν αφαιρείς εσύ τον πίνακα θα δεις όταν πάρεις το πρωτοκολλημένο έγγραφο ότι δεν θα έχει τον
+                        πίναακα υπογραφών.
+                    </p>
+                </div>
+            </div>
+
+            <div
+                style="margin-top: 2rem; padding: 1rem 1.5rem; background-color: #fffbeb; color: #92400e; border: 1px solid #fde68a; border-radius: 8px; font-weight: 500; display: flex; align-items: flex-start; gap: 0.75rem;">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    style="flex-shrink: 0; width: 24px; height: 24px; margin-top: 0.1rem;">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                    </path>
+                </svg>
+                <div>
+                    <strong>Προσοχή!</strong> Αν και η λογική της συγκεκριμένης επέκτασης μπορεί να προσαρμοστεί σε όλα
+                    τα συστήματα στα οποία ανεβάζουμε αρχεία που αφαιρούμε χειροκίνητα πίνακα υπογραφών, προς το παρόν η
+                    συγκεκριμένη επέκταση έχει δηλωθεί να λειτουργεί <u>αποκλειστικά</u>
+                    για το περιβάλλον του <strong>Δήμου Αρταίων (shde.arta.gr)</strong>. Αν θέλετε να λειτουργήσει και
+                    στον δικό σας φορέα μπορείτε να επικοινωνήσετε μαζί μας dnikolos [at] gmail.com.
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="templates">
+            <h2 class="section-title">Τα Πρότυπα Word</h2>
+            <!--TODO: make this link button-->
+            <a href="./template.dotx" class="btn btn-secondary">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                    </path>
+                </svg>
+                Λήψη προτύπου
+            </a>
+            <p style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 2rem;">
+                Για να γνωρίζει η επέκταση ποιο κομμάτι πρέπει να αφαιρέσει, χρησιμοποιούμε ένα ειδικό πλαίσιο.
+                Απλά τοποθετήστε την ψηφιακή ή σκαναρισμένη υπογραφή σας μέσα σε αυτό.
+                Αν δεν διαγράψετε ολόκληρο τον πίνακα των υπογραφών θα είστε εντάξει. Μπορείτε να διαγράψετε κελιά και
+                να αλλάξετε ό,τι κείμενο θέλετε, απλά μην σβήσετε όλο τον πίνακα. Μπορείτε να πάρετε τον πίνακα και να
+                τον βάλετε στα δικά σας έγγραφα.
+            </p>
+
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Πίσω από τα παρασκήνια (Τεχνικές Λεπτομέρειες)</h2>
+            <div style="color: var(--text-light); font-size: 0.95rem; line-height: 1.7;">
+                <p style="margin-bottom: 1rem;">Όταν επισυνάπτετε ένα αρχείο, η επέκταση παρεμβαίνει στο επίπεδο του
+                    browser <strong>πριν</strong> αυτό σταλεί στον server του SHDE. Λειτουργεί ως ένας ενδιάμεσος
+                    (proxy) στην κανονική διαδικασία μεταφόρτωσης.</p>
+                <p style="margin-bottom: 1rem;">Συγκεκριμένα, διαβάζει το αρχείο Word, το οποίο τεχνικά είναι ένα
+                    συμπιεσμένο αρχείο (ZIP) που περιέχει κώδικα XML. Στη συνέχεια, αναζητά και αφαιρεί αποκλειστικά τα
+                    XML nodes που αντιστοιχούν στο <em>Πλαίσιο Υπογραφής</em> (καθώς και το οπτικό του περιεχόμενο),
+                    αφήνοντας το υπόλοιπο κείμενο ανέπαφο.</p>
+                <p style="margin-bottom: 1rem;">Ο ακριβής εντοπισμός της υπογραφής είναι εφικτός επειδή ο συγκεκριμένος
+                    πίνακας στο πρότυπο Word έχει σημανθεί με ένα ειδικό πεδίο ελέγχου (Content Control) που φέρει το
+                    αναγνωριστικό <code>signatures</code>. Έτσι διασφαλίζεται πως δεν θα επηρεαστεί κανένα άλλο τμήμα
+                    του εγγράφου.</p>
+                <p>Τέλος, ανασυσκευάζει το "καθαρό" XML πίσω σε κανονική μορφή <code>.docx</code> και ολοκληρώνει το
+                    ανέβασμα με το αλλαγμένο αρχείο. Όλη αυτή η επεξεργασία γίνεται τοπικά στη μνήμη του browser σας,
+                    πράγμα που σημαίνει πως <strong>τα δεδομένα σας δεν στέλνονται ποτέ σε κανέναν τρίτο server</strong>
+                    για επεξεργασία.</p>
+            </div>
+        </div>
+
+        <footer>
+            Φτιάχτηκε για να διευκολύνει την καθημερινή εργασία στο γραφείο.
+        </footer>
+    </div>
+
+
+</body>
+
+</html>

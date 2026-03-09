@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "Αφαίρεση υπογραφών",
+    "version": "1.0",
+    "description": "Αυτόματη αφαίρεση υπογραφών πριν την πρωτοκόλληση εγγράφου",
+    "icons": {
+        "128": "icon128.png"
+    },
+    "permissions": [
+        "activeTab"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "*://shde.arta.gr/Requests/CreateAitima*",
+                "*://shde.arta.gr/Requests/EditAitima/*",
+                "*://shde.arta.gr/Eggrafa/Edit/*"
+            ],
+            "js": [
+                "jszip.min.js",
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ]
+}
